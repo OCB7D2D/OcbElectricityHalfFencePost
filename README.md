@@ -1,4 +1,4 @@
-# OCB Electricity Half Fence Post - 7 Days to Die (V2.1) Addon
+# OCB Electricity Half Fence Post - 7 Days to Die (V3.4) Addon
 
 Small XML modlet adding a one block tall electric fence post with
 three version that differ in the height where the shock wire is
@@ -26,11 +26,11 @@ Once you pick up a block you will get the actual variant back instead
 of the generic helper block. I already fixed this issue in another mod,
 but this would make this mod EAC incompatible. If you don't mind disabling
 EAC, you may additionally install [OCB Multiway Switch Buttons][6] ([Nexus][7])
-or [OCB Remote Turret Control][4] ([Nexus][5]) too, in order to also profit
+or [OCB Remote Turret Control][8] ([Nexus][5]) too, in order to also profit
 from that fix. Some of my other Non-EAC electricity mods include that fix
 too, but I'm too lazy to keep an up to date list here ;-)
 
-[4]: https://github.com/OCB7D2D/OcbRemoteTurretControl
+[8]: https://github.com/OCB7D2D/OcbRemoteTurretControl
 [5]: https://www.nexusmods.com/7daystodie/mods/2279
 [6]: https://github.com/OCB7D2D/OcbElectricityButtonsPush
 [7]: https://www.nexusmods.com/7daystodie/mods/1741
@@ -45,7 +45,7 @@ Only clone or download the repo if you know what you do!
 
 ## Changelog
 
-### Unreleased
+### Version 0.8.0
 
 - Update compatibility for 7 Days to Die V3.4
 
